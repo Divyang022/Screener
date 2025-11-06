@@ -1,0 +1,81 @@
+.table-container {
+  width: 95%;
+  margin: 20px auto;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e6e6e6;
+}
+tr.first-header th {
+  text-align: left;      /* align text left */
+  padding-left: 20px;    /* space from left edge */
+  font-size: 20px;
+  font-weight: bold;
+  border-bottom: 1px solid #e2e2e2;
+  color: #555;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+thead {
+  background-color: #fafafa;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+th {
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+  color: #555;
+  font-weight: bold;
+}
+
+th.right {
+  text-align: right;
+}
+
+tbody tr {
+  border-bottom: 1px solid #d1d1d1;
+}
+
+tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+td {
+  padding: 14px;
+  font-size: 14px;
+  color: #333;
+}
+
+th.middle,td.middle{
+     text-align: left;
+}
+
+.name-cell {
+  display: inline-flex;   
+  align-items: center;
+   
+  gap: 8px;
+}
+
+.row-number {
+  color: #555;
+  font-weight: 500;
+}
+
+.company-name {
+ 
+  font-weight: bold;
+  cursor: pointer;
+}
+.index-col {
+  width: 50px;
+  font-weight: 600;
+  color: #555;
+  
+}

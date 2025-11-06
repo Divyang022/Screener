@@ -1,0 +1,260 @@
+[
+  {
+    "name": "Reliance Industries Ltd",
+    "subSector": "Oil & Gas - Refining & Marketing",
+    "marketCap": "19,93,468.54",
+    "closePrice": "1,473.10"
+  },
+  {
+    "name": "HDFC Bank Ltd",
+    "subSector": "Private Banks",
+    "marketCap": "15,14,984.85",
+    "closePrice": "985.25"
+  },
+  {
+    "name": "Bharti Airtel Ltd",
+    "subSector": "Telecom Services",
+    "marketCap": "12,67,191.04",
+    "closePrice": "2,113.30"
+  },
+  {
+    "name": "Tata Consultancy Services Ltd",
+    "subSector": "IT Services & Consulting",
+    "marketCap": "10,81,880.53",
+    "closePrice": "2,990.20"
+  },
+  {
+    "name": "ICICI Bank Ltd",
+    "subSector": "Private Banks",
+    "marketCap": "9,54,919.74",
+    "closePrice": "1,336.90"
+  },
+  {
+    "name": "State Bank of India",
+    "subSector": "Public Banks",
+    "marketCap": "8,83,923.94",
+    "closePrice": "957.60"
+  },
+  {
+    "name": "Bajaj Finance Ltd",
+    "subSector": "Consumer Finance",
+    "marketCap": "6,56,939.77",
+    "closePrice": "1,057.00"
+  },
+  {
+    "name": "Infosys Ltd",
+    "subSector": "IT Services & Consulting",
+    "marketCap": "6,08,490.05",
+    "closePrice": "1,467.90"
+  },
+  {
+    "name": "Hindustan Unilever Ltd",
+    "subSector": "FMCG - Household Products",
+    "marketCap": "5,74,639.53",
+    "closePrice": "2,445.70"
+  },
+  {
+    "name": "Life Insurance Corporation Of India",
+    "subSector": "Insurance",
+    "marketCap": "5,72,855.04",
+    "closePrice": "905.70"
+  },
+  {
+    "name": "Larsen and Toubro Ltd",
+    "subSector": "Construction & Engineering",
+    "marketCap": "5,39,832.96",
+    "closePrice": "3,924.40"
+  },
+  {
+    "name": "ITC Ltd",
+    "subSector": "FMCG - Tobacco",
+    "marketCap": "5,12,263.28",
+    "closePrice": "408.90"
+  },
+  {
+    "name": "Maruti Suzuki India Ltd",
+    "subSector": "Four Wheelers",
+    "marketCap": "4,83,362.52",
+    "closePrice": "15,374.00"
+  },
+  {
+    "name": "Mahindra and Mahindra Ltd",
+    "subSector": "Four Wheelers",
+    "marketCap": "4,29,760.57",
+    "closePrice": "3,581.20"
+  },
+  {
+    "name": "Kotak Mahindra Bank Ltd",
+    "subSector": "Private Banks",
+    "marketCap": "4,16,936.19",
+    "closePrice": "2,096.60"
+  },
+  {
+    "name": "HCL Technologies Ltd",
+    "subSector": "IT Services & Consulting",
+    "marketCap": "4,13,699.58",
+    "closePrice": "1,529.10"
+  },
+  {
+    "name": "Sun Pharmaceutical Industries Ltd",
+    "subSector": "Pharmaceuticals",
+    "marketCap": "4,05,487.61",
+    "closePrice": "1,690.00"
+  },
+  {
+    "name": "Axis Bank Ltd",
+    "subSector": "Private Banks",
+    "marketCap": "3,80,637.84",
+    "closePrice": "1,226.60"
+  },
+  {
+    "name": "UltraTech Cement Ltd",
+    "subSector": "Cement",
+    "marketCap": "3,47,583.50",
+    "closePrice": "11,819.00"
+  },
+  {
+    "name": "Titan Company Ltd",
+    "subSector": "Precious Metals, Jewellery & Watches",
+    "marketCap": "3,38,274.71",
+    "closePrice": "3,813.50"
+  },
+  {
+    "name": "Bajaj Finserv Ltd",
+    "subSector": "Insurance",
+    "marketCap": "3,31,020.78",
+    "closePrice": "2,073.20"
+  },
+  {
+    "name": "NTPC Ltd",
+    "subSector": "Power Generation",
+    "marketCap": "3,20,571.78",
+    "closePrice": "330.60"
+  },
+  {
+    "name": "Adani Enterprises Ltd",
+    "subSector": "Trading",
+    "marketCap": "3,19,825.03",
+    "closePrice": "2,718.90"
+  },
+  {
+    "name": "Wipro Ltd",
+    "subSector": "IT Services & Consulting",
+    "marketCap": "3,10,982.22",
+    "closePrice": "577.80"
+  },
+  {
+    "name": "Asian Paints Ltd",
+    "subSector": "FMCG - Household Products",
+    "marketCap": "3,08,606.70",
+    "closePrice": "3,225.20"
+  },
+  {
+    "name": "Power Grid Corporation Of India Ltd",
+    "subSector": "Power Transmission & Distribution",
+    "marketCap": "2,96,175.17",
+    "closePrice": "291.90"
+  },
+  {
+    "name": "Adani Green Energy Ltd",
+    "subSector": "Power Generation",
+    "marketCap": "2,95,895.67",
+    "closePrice": "1,855.05"
+  },
+  {
+    "name": "Adani Transmission Ltd",
+    "subSector": "Power Transmission & Distribution",
+    "marketCap": "2,95,095.50",
+    "closePrice": "2,640.85"
+  },
+  {
+    "name": "SBI Life Insurance Company Ltd",
+    "subSector": "Insurance",
+    "marketCap": "2,90,593.50",
+    "closePrice": "2,900.40"
+  },
+  {
+    "name": "JSW Steel Ltd",
+    "subSector": "Iron & Steel",
+    "marketCap": "2,80,469.98",
+    "closePrice": "1,240.25"
+  },
+  {
+    "name": "Hindalco Industries Ltd",
+    "subSector": "Aluminium & Copper",
+    "marketCap": "2,54,940.60",
+    "closePrice": "550.20"
+  },
+  {
+    "name": "Britannia Industries Ltd",
+    "subSector": "FMCG - Foods & Beverages",
+    "marketCap": "2,44,823.04",
+    "closePrice": "6,205.90"
+  },
+  {
+    "name": "Tata Motors Ltd",
+    "subSector": "Four Wheelers",
+    "marketCap": "2,43,109.95",
+    "closePrice": "891.40"
+  },
+  {
+    "name": "Grasim Industries Ltd",
+    "subSector": "Diversified",
+    "marketCap": "2,31,578.47",
+    "closePrice": "2,048.30"
+  },
+  {
+    "name": "IndusInd Bank Ltd",
+    "subSector": "Private Banks",
+    "marketCap": "2,30,180.86",
+    "closePrice": "1,202.90"
+  },
+  {
+    "name": "Tech Mahindra Ltd",
+    "subSector": "IT Services & Consulting",
+    "marketCap": "2,27,975.27",
+    "closePrice": "1,176.50"
+  },
+  {
+    "name": "Divi's Laboratories Ltd",
+    "subSector": "Pharmaceuticals",
+    "marketCap": "2,25,730.33",
+    "closePrice": "3,378.80"
+  },
+  {
+    "name": "Tata Steel Ltd",
+    "subSector": "Iron & Steel",
+    "marketCap": "2,23,143.09",
+    "closePrice": "141.15"
+  },
+  {
+    "name": "Coal India Ltd",
+    "subSector": "Mining",
+    "marketCap": "2,20,882.65",
+    "closePrice": "217.45"
+  },
+  {
+    "name": "Eicher Motors Ltd",
+    "subSector": "Two & Three Wheelers",
+    "marketCap": "2,16,340.14",
+    "closePrice": "3,941.75"
+  },
+  {
+    "name": "Cipla Ltd",
+    "subSector": "Pharmaceuticals",
+    "marketCap": "2,11,450.91",
+    "closePrice": "1,575.60"
+  },
+  {
+    "name": "Dr Reddy's Laboratories Ltd",
+    "subSector": "Pharmaceuticals",
+    "marketCap": "2,10,674.18",
+    "closePrice": "5,009.40"
+  },
+  {
+    "name": "Tata Consumer Products Ltd",
+    "subSector": "FMCG - Foods & Beverages",
+    "marketCap": "2,00,108.41",
+    "closePrice": "1,066.70"
+  }
+]
